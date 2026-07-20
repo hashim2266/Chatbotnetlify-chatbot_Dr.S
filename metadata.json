@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SMBPA: Tanya Chatbot Dr. S",
+  "description": "A ruled-based and AI-powered support chatbot for the MoF Asset Management Helpdesk System (SMBPA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
